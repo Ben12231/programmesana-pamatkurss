@@ -10,5 +10,5 @@
 3.4
 3
 2
-## Skaitļu duelis
+## Skaitļu duelīts
 Programmas 26.py palaišanai terminālī ir jāievada komanda python 26.py. Programmā izmantotā formula ir rezultats = (speks ** 2) * veiksme + 10.
